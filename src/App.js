@@ -17,6 +17,8 @@ function App() {
         >
           Learn React CI/CD
         </a>
+        <h1>Heading</h1>
+        <h2>Sub Heading</h2>
       </header>
     </div>
   );
