@@ -1,5 +1,8 @@
 name: Auto Deploye
 on: [push, workflow_dispatch]
+permissions:
+    contents: read
+    id-token: write
 jobs:
     test:
         runs-on: ubuntu-latest
