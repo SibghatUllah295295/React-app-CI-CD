@@ -1,4 +1,4 @@
-```yaml
+
 name: React CI/CD - AWS EC2
 
 on:
