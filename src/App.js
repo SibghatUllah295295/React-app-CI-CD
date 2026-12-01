@@ -15,7 +15,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn React CI/CD
+          Learn React CI/CD..
         </a>
         <h1>Heading</h1>
         <h2>Sub Heading</h2>
