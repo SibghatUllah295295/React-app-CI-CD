@@ -2,7 +2,7 @@
   "name": "my-app",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://github.com/SibghatUllah295295/React-app-CI-CD",
+  "homepage": "https://sibghatullah95295.github.io/React-app-CI-CD",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",
