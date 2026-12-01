@@ -17,8 +17,8 @@ function App() {
         >
           Learn React CI/CD..
         </a>
-        <h1>Heading</h1>
-        <h2>Sub Heading</h2>
+        <h1>Github Actions Project</h1>
+        <h2>Next project will be Terraform+Github-Actions+AWS+NGINX Server</h2>
       </header>
     </div>
   );
