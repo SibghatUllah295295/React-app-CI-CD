@@ -1,4 +1,3 @@
-
 name: React CI/CD - AWS EC2
 
 on:
@@ -92,4 +91,3 @@ jobs:
 
       - name: Deployment complete
         run: echo "React application successfully deployed to EC2 🚀"
-```
